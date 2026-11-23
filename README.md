@@ -1,101 +1,44 @@
-# Tarek Dorgam
+# Hi, I'm Tarek Dorgam 👋
 
-### 🚀 AI Engineer (In Training) | Machine Learning & Deep Learning | MLOps
+**AI Engineering Student · Deep Learning · NLP · Computer Vision**
 
-<div align="center">
-  <img src="https://github.com/SP-XD/SP-XD/blob/main/images/hellocoders_rounded.gif?raw=true" width="60%" />
-  <br>
-  <img src="https://github.com/SP-XD/SP-XD/blob/main/images/dev-working_rounded.gif?raw=true" width="40%" />
-</div>
+I'm a third-year AI bachelor student at the Faculty of Artificial Intelligence, Kafrelsheikh University (class of 2028). My direction is an NLP major with a Computer Vision minor, and I'm currently focused on deep learning after building a solid classical machine learning foundation. I enjoy taking models end to end: data preparation, training, evaluation, and deployment.
 
 ---
 
-## 👨‍💻 About Me
+## 🔭 What I'm Focused On
 
-* 🧠 AI Engineer in training, focused on **Machine Learning, Deep Learning, Computer Vision, and MLOps**.
-* 🔬 Building end-to-end ML projects from **data preparation → model training → evaluation → deployment → CI/CD**.
-* 📚 Strong foundation in **Linear Algebra, Calculus, Probability & Statistics, and Discrete Mathematics**.
-* 🐍 Working mainly with **Python, PyTorch, Scikit-Learn, FastAPI, Docker, MLflow, and GitHub Actions**.
-* 💬 Ask me about **AI, Machine Learning, Computer Vision, MLOps, PC Building, or Tech**.
-* 📫 Telegram: [@tarek_dorgam](https://t.me/tarek_dorgam)
+- Deep learning with PyTorch: computer vision today, NLP next
+- Model robustness and failure analysis
+- Serving ML models with FastAPI, ONNX Runtime, and Docker
+- Competitive programming in C++ on Codeforces and AtCoder
 
----
+## 🛠️ Tech Stack
 
-## 🚀 Featured Project
+![Python](https://img.shields.io/badge/Python-FFD43B?style=flat&logo=python&logoColor=darkgreen)
+![PyTorch](https://img.shields.io/badge/PyTorch-red?style=flat&logo=pytorch&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=flat&logo=c%2B%2B&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat&logo=postgresql&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat&logo=scikitlearn&logoColor=white)
+![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat&logo=opencv&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
+![ONNX](https://img.shields.io/badge/ONNX-005CED?style=flat&logo=onnx&logoColor=white)
 
-### ♻️ Smart Waste Material Recognition
+## 📌 Featured Projects
 
-End-to-end **Computer Vision + MLOps** project for classifying waste images into 9 categories using the RealWaste dataset.
+- 🌿 **[Green-Lens](https://github.com/tarekdorgam127-gif/Green-Lens)**: production-grade plant leaf disease diagnosis with ResNet-18 transfer learning, Grad-CAM explainability, and a bilingual Arabic/English agronomic knowledge base. 99.66% test accuracy, 1.53 ms GPU inference.
+- ♻️ **[Waste Classifier](https://github.com/tarekdorgam127-gif/waste-classifier)**: 9-class waste material recognition (88.78% test accuracy) served through FastAPI and ONNX Runtime, with MLflow experiment tracking, Docker, and GitHub Actions CI.
+- 🧮 **[mini-autograd](https://github.com/tarekdorgam127-gif/mini-autograd)**: a tiny automatic differentiation engine built from scratch in Python, with reverse-mode autodiff and a small MLP trained on XOR.
+- 🧪 **[ml-failure-lab](https://github.com/tarekdorgam127-gif/ml-failure-lab)**: controlled experiments on how classical ML models degrade under feature noise, label noise, and outliers in the training data.
+- 🤟 **[Arabic Sign Language Interpreter](https://github.com/tarekdorgam127-gif/Arabic-Simple-Sign-Language-Interpreter)**: recognizing Arabic sign-language letters with OpenCV, MediaPipe hand landmarks, and scikit-learn.
+- ⭕ **[CNN Shape Classifier](https://github.com/tarekdorgam127-gif/CNN-Blank-Circle-Nought-Classification)**: a custom PyTorch CNN that classifies Tic-Tac-Toe cells as blank, circle, or nought.
 
-**Highlights:**
+## 🏆 Competitive Programming
 
-* 🧠 ResNet18 Transfer Learning
-* 📊 **88.78% Test Accuracy**
-* 🔬 MLflow experiment tracking
-* ⚡ ONNX model export + ONNX Runtime inference
-* 🚀 FastAPI REST API
-* 🐳 Dockerized deployment
-* 🧪 Automated testing with Pytest
-* 🔄 GitHub Actions CI
-* 📝 Structured JSON logging
-* 🐳 Docker Hub image publishing
+I train algorithmic problem solving in C++ on [Codeforces](https://codeforces.com/profile/tarekdorgam127) and AtCoder, sharpening the data structures and algorithms side alongside the ML work.
 
-**Tech:** Python · PyTorch · TorchVision · FastAPI · ONNX · ONNX Runtime · MLflow · Docker · GitHub Actions
+## 📫 Contact
 
----
-
-## 🛠️ Tech Stack & Tools
-
-### 🤖 AI / Machine Learning
-
-![Python](https://img.shields.io/badge/Python-FFD43B?style=flat\&logo=python\&logoColor=darkgreen)
-![PyTorch](https://img.shields.io/badge/PyTorch-red?style=flat\&logo=pytorch\&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-orange?style=flat\&logo=tensorflow\&logoColor=white)
-![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat\&logo=scikitlearn\&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat\&logo=pandas\&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat\&logo=numpy\&logoColor=white)
-
-### ⚙️ MLOps / Deployment
-
-![MLflow](https://img.shields.io/badge/MLflow-0194E2?style=flat\&logo=mlflow\&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat\&logo=docker\&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat\&logo=fastapi\&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat\&logo=githubactions\&logoColor=white)
-![ONNX](https://img.shields.io/badge/ONNX-005CED?style=flat\&logo=onnx\&logoColor=white)
-
-### 💻 Development
-
-![Git](https://img.shields.io/badge/GIT-E44C30?style=flat\&logo=git\&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=flat\&logo=c%2B%2B\&logoColor=white)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat\&logo=jupyter\&logoColor=white)
-![VSCode](https://img.shields.io/badge/VS_Code-0078D4?style=flat\&logo=visualstudiocode\&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat\&logo=linux\&logoColor=black)
-
----
-
-## 📌 Current Focus
-
-* 🤖 Deep Learning & Computer Vision
-* ⚙️ MLOps & ML Systems
-* 🚀 Model Deployment & Optimization
-* 🐳 Docker & Containerization
-* 📈 Experiment Tracking & Model Evaluation
-* 🔄 CI/CD for Machine Learning
-
----
-
-## 📂 Projects
-
-| Project                          | Description                                        | Technologies                               |
-| -------------------------------- | -------------------------------------------------- | ------------------------------------------ |
-| ♻️ **Waste Classifier**          | End-to-end waste image classification + deployment | PyTorch · FastAPI · ONNX · MLflow · Docker |
-| 🔬 **Machine Learning Projects** | ML experiments and model development               | Python · Scikit-Learn · Pandas             |
-| 🧠 **Deep Learning Projects**    | Neural networks and Computer Vision experiments    | PyTorch · TorchVision                      |
-
----
-
-<div align="center">
-
-### 🚀 Always learning. Always building.
-
-</div>
+- LinkedIn: [tarek-dorgam](https://www.linkedin.com/in/tarek-dorgam-b67a16360/)
+- Telegram: [@tarek_dorgam](https://t.me/tarek_dorgam)
