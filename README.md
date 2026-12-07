@@ -27,6 +27,7 @@ I'm a third-year AI bachelor student at the Faculty of Artificial Intelligence, 
 
 ## 📌 Featured Projects
 
+- 🏐 **[volleyball-gar](https://github.com/tarekdorgam127-gif/volleyball-gar)**: hierarchical multi-agent recognition of volleyball group activities with person, group and scene LSTMs and team-level prediction on the Volleyball dataset. 90.73% test accuracy, 0.9107 macro F1 on the official 55-match split.
 - 🌿 **[Green-Lens](https://github.com/tarekdorgam127-gif/Green-Lens)**: production-grade plant leaf disease diagnosis with ResNet-18 transfer learning, Grad-CAM explainability, and a bilingual Arabic/English agronomic knowledge base. 99.66% test accuracy, 1.53 ms GPU inference.
 - ♻️ **[Waste Classifier](https://github.com/tarekdorgam127-gif/waste-classifier)**: 9-class waste material recognition (88.78% test accuracy) served through FastAPI and ONNX Runtime, with MLflow experiment tracking, Docker, and GitHub Actions CI.
 - 🧮 **[mini-autograd](https://github.com/tarekdorgam127-gif/mini-autograd)**: a tiny automatic differentiation engine built from scratch in Python, with reverse-mode autodiff and a small MLP trained on XOR.
