@@ -28,12 +28,11 @@ I'm a third-year AI bachelor student at the Faculty of Artificial Intelligence, 
 ## 📌 Featured Projects
 
 - 🏐 **[volleyball-gar](https://github.com/tarekdorgam127-gif/volleyball-gar)**: hierarchical multi-agent recognition of volleyball group activities with person, group and scene LSTMs and team-level prediction on the Volleyball dataset. 90.73% test accuracy, 0.9107 macro F1 on the official 55-match split.
-- 🌿 **[Green-Lens](https://github.com/tarekdorgam127-gif/Green-Lens)**: production-grade plant leaf disease diagnosis with ResNet-18 transfer learning, Grad-CAM explainability, and a bilingual Arabic/English agronomic knowledge base. 99.66% test accuracy, 1.53 ms GPU inference.
+- 🚦 **[Tayyar](https://github.com/tarekdorgam127-gif/Tayyar)**: a multi-agent traffic-signal simulation where each of four intersections sets its own green time from its own queue and the queue messages its neighbours send it. 41 tests, seeded runs, and a README that reports the mixed result honestly: cooperative control beats a fixed-time plan by 14.22% network-wide.
+- 🌿 **[Green-Lens](https://github.com/tarekdorgam127-gif/Green-Lens)**: production-grade plant leaf disease diagnosis with ResNet-18 transfer learning, Grad-CAM explainability, and a bilingual Arabic/English agronomic knowledge base. 99.66% test accuracy, 1.53 ms GPU inference. I built this end to end myself.
 - ♻️ **[Waste Classifier](https://github.com/tarekdorgam127-gif/waste-classifier)**: 9-class waste material recognition (88.78% test accuracy) served through FastAPI and ONNX Runtime, with MLflow experiment tracking, Docker, and GitHub Actions CI.
 - 🧮 **[mini-autograd](https://github.com/tarekdorgam127-gif/mini-autograd)**: a tiny automatic differentiation engine built from scratch in Python, with reverse-mode autodiff and a small MLP trained on XOR.
 - 🧪 **[ml-failure-lab](https://github.com/tarekdorgam127-gif/ml-failure-lab)**: controlled experiments on how classical ML models degrade under feature noise, label noise, and outliers in the training data.
-- 🤟 **[Arabic Sign Language Interpreter](https://github.com/tarekdorgam127-gif/Arabic-Simple-Sign-Language-Interpreter)**: recognizing Arabic sign-language letters with OpenCV, MediaPipe hand landmarks, and scikit-learn.
-- ⭕ **[CNN Shape Classifier](https://github.com/tarekdorgam127-gif/CNN-Blank-Circle-Nought-Classification)**: a custom PyTorch CNN that classifies Tic-Tac-Toe cells as blank, circle, or nought.
 
 ## 🏆 Competitive Programming
 
